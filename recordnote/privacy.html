@@ -91,7 +91,7 @@
 <p>아이폰이 받아쓰기에 필요한 언어 자료를 애플에서 내려받을 수 있습니다. 이 과정은 애플이 처리합니다.</p>
 
 <h3>라. 받아쓰기 개선 자료 보내기(동의한 경우만)</h3>
-<p>사용자가 「받아쓰기 개선 참여」에 동의하면 앱이 5번에 적은 자료를 보냅니다. 한국어로 쓸 때, 미국 앱스토어에서 영어로 쓸 때, 일본 앱스토어에서 일본어로 쓸 때만 묻고 보냅니다. 미국에서는 동의 창에 나온 주에 사는 사용자만 참여할 수 있습니다.</p>
+<p>사용자가 「받아쓰기 개선 참여」에 동의하면 앱이 5번에 적은 자료를 보냅니다. 한국어로 쓸 때, 미국 앱스토어에서 영어로 쓸 때, 일본 앱스토어에서 일본어로 쓸 때만 묻고 보냅니다. 미국에서는 동의 창에 나온 주에 사는 사용자만 참여할 수 있습니다. 서버는 접속한 곳이 동의 창에 나온 주가 아니면 영어 자료를 받지 않습니다.</p>
 
 <h2>5. 개발자가 모으는 정보</h2>
 <p>개발자는 사용자가 「받아쓰기 개선 참여」에 동의한 경우에만 아래 자료를 모읍니다. 앱에는 회원가입, 로그인, 이용 통계 도구가 없습니다.</p>
@@ -106,7 +106,7 @@
 <ul>
   <li>내 목소리를 등록한 사용자의 말만 보냅니다. 등록하지 않으면 동의해도 아무것도 보내지 않습니다.</li>
   <li>동의하지 않아도 앱의 모든 기능을 그대로 쓸 수 있습니다.</li>
-  <li>자료에는 누가 보냈는지 적지 않습니다. 보낼 때 접속 주소(IP)가 Cloudflare에 전달되지만, 개발자는 접속 주소를 저장하지 않습니다. Cloudflare는 서비스를 운영하고 지키기 위해 접속 기록을 처리할 수 있습니다.</li>
+  <li>자료에는 누가 보냈는지 적지 않습니다. 보낼 때 접속 주소(IP)가 Cloudflare에 전달되지만, 개발자는 접속 주소를 저장하지 않습니다. 미국에서 영어로 보내는 자료는 서버가 접속 주소로 추정한 나라와 주를 확인합니다. 서버는 이 값을 자료를 받을지 정하는 데만 쓰고 저장하지 않습니다. Cloudflare는 서비스를 운영하고 지키기 위해 접속 기록을 처리할 수 있습니다.</li>
 </ul>
 
 <h3>가. 해외 보관</h3>
@@ -233,7 +233,7 @@ The app does not send recordings or text. The server may log general connection 
 <p>Your iPhone may download language assets for transcription from Apple. Apple handles this process.</p>
 
 <h3>d. Transcription improvement data (only if you agree)</h3>
-<p>If you agree to help improve transcription, the app sends the data described in section 5. The app asks for and sends this data only when used in Korean, in English with the U.S. App Store, or in Japanese with the Japan App Store. In the United States, only people who live and record in a state listed on the consent screen can take part.</p>
+<p>If you agree to help improve transcription, the app sends the data described in section 5. The app asks for and sends this data only when used in Korean, in English with the U.S. App Store, or in Japanese with the Japan App Store. In the United States, only people who live and record in a state listed on the consent screen can take part. The server does not accept English data sent from outside those states.</p>
 
 <h2>5. Information the developer collects</h2>
 <p>The developer collects the data below only if you agree to help improve transcription. The app has no sign-up, no login, and no analytics tools.</p>
@@ -248,7 +248,7 @@ The app does not send recordings or text. The server may log general connection 
 <ul>
   <li>Only the speech of a user who has registered their voice is sent. If you have not registered your voice, nothing is sent even if you agree.</li>
   <li>All features work the same if you do not agree.</li>
-  <li>The data does not say who sent it. Your IP address reaches Cloudflare during sending, but the developer does not store it. Cloudflare may process connection records to run and protect its service.</li>
+  <li>The data does not say who sent it. Your IP address reaches Cloudflare during sending, but the developer does not store it. For data sent in English, the server checks the country and state estimated from your IP address. It uses them only to decide whether to accept the data and does not store them. Cloudflare may process connection records to run and protect its service.</li>
 </ul>
 
 <h3>a. Storage outside Korea</h3>
@@ -382,7 +382,7 @@ For privacy questions or requests, please email us and we will reply.</p>
   <li>自分の声を登録した人の発言だけを送ります。登録しなければ、同意しても何も送りません。</li>
   <li>同意しなくても、アプリのすべての機能を同じように使えます。</li>
   <li>病歴などの配慮が必要な内容や、秘密にすべき内容を含む録音では、協力をオフにしてください。</li>
-  <li>データには、誰が送ったかを書きません。送るときにIPアドレスがCloudflareに届きますが、開発者は保存しません。Cloudflareは、サービスの運営と保護のために接続記録を処理することがあります。</li>
+  <li>データには、誰が送ったかを書きません。送るときにIPアドレスがCloudflareに届きますが、開発者は保存しません。アメリカで英語で送るデータは、サーバーがIPアドレスから推定した国と州を確認します。受け取るかどうかの判断にだけ使い、保存しません。Cloudflareは、サービスの運営と保護のために接続記録を処理することがあります。</li>
 </ul>
 
 <h3>a. 外国での取り扱い</h3>
