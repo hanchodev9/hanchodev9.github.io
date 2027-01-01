@@ -100,7 +100,7 @@
 <tr><td>모으는 자료</td><td>받아쓴 글에서 사용자가 고친 낱말(최대 6초)과 앞뒤 낱말(각각 최대 0.5초)의 사용자 본인 목소리, 그 부분의 고치기 전 글과 고친 글, 자료마다 붙이는 무작위 번호. 한 번에 최대 7초입니다. 말한 내용의 명사(사람·장소·상품 이름 등)가 들어갈 수 있고, 사용자가 말한 다른 사람의 이름도 들어갈 수 있습니다.</td></tr>
 <tr><td>모으지 않는 자료</td><td>앱이 다른 사람의 말로 구분한 부분(앱이 말한 사람을 잘못 구분하면 섞일 수 있습니다), 네 자리 넘게 이어진 번호나 메일 주소가 든 부분, 나머지 녹음, 계정과 기기 정보, 녹음 제목과 시각</td></tr>
 <tr><td>쓰는 곳</td><td>음성 인식 모델 학습. 누구의 목소리인지 알아내는 데 쓰지 않습니다.</td></tr>
-<tr><td>보관 기간</td><td>보낸 날부터 1년. 그 뒤 저절로 지웁니다. 참여를 끄면 그 전이라도 지웁니다.</td></tr>
+<tr><td>보관 기간</td><td>보낸 날부터 90일. 그 뒤 저절로 지웁니다. 참여를 끄면 그 전이라도 지웁니다.</td></tr>
 <tr><td>모으는 근거</td><td>사용자의 동의(개인정보 보호법 제15조 제1항 제1호). 만 14세 이상이라고 확인한 사용자만 참여할 수 있습니다. 영어와 일본어로 쓸 때는 만 18세 이상이어야 합니다.</td></tr>
 </table></div>
 <ul>
@@ -117,7 +117,7 @@
 <tr><td>보관하는 나라</td><td>미국</td></tr>
 <tr><td>보내는 항목</td><td>위 표의 「모으는 자료」</td></tr>
 <tr><td>보내는 때와 방법</td><td>사용자가 낱말을 고칠 때마다 암호화한 인터넷 연결로 보냅니다. 접속한 곳과 가까운 나라의 Cloudflare 서버가 먼저 받아 형식을 확인한 뒤 미국에 저장합니다. 이 서버의 나라는 접속한 곳에 따라 달라집니다.</td></tr>
-<tr><td>맡기는 일과 기간</td><td>자료를 받아 보관하는 일. 보낸 날부터 1년</td></tr>
+<tr><td>맡기는 일과 기간</td><td>자료를 받아 보관하는 일. 보낸 날부터 90일</td></tr>
 <tr><td>거부하는 방법과 효과</td><td>동의 창에서 동의하지 않거나 설정 &gt; 받아쓰기 개선 참여를 끄면 됩니다. 거부하면 자료를 보내지 않으며 다른 불이익은 없습니다.</td></tr>
 </table></div>
 
@@ -142,7 +142,7 @@
   <li>사용자가 설정 &gt; 내 목소리 &gt; [목소리 지우기]를 누르면 내 목소리 특징이 이 아이폰에서 지워집니다.</li>
   <li>앱을 지우면 앱 문서 폴더의 모든 기록과 내 목소리 특징이 함께 지워집니다.</li>
   <li>설정 &gt; 받아쓰기 개선 참여를 끄면 더 보내지 않고, 보낸 자료도 서버에서 지웁니다. 인터넷이 끊겨 있으면 다음에 앱을 열 때 지웁니다. 참여는 그대로 두고 보낸 자료만 지우려면 같은 곳의 [보낸 자료 지우기]를 누릅니다.</li>
-  <li>앱을 지우면 어느 자료를 보냈는지 알 수 없어 서버의 자료를 골라 지울 수 없습니다. 앱을 지우기 전에 먼저 참여를 꺼 주세요. 지우지 않은 자료는 1년 뒤 저절로 지워집니다.</li>
+  <li>앱을 지우면 어느 자료를 보냈는지 알 수 없어 서버의 자료를 골라 지울 수 없습니다. 앱을 지우기 전에 먼저 참여를 꺼 주세요. 지우지 않은 자료는 90일 뒤 저절로 지워집니다.</li>
   <li>지울 때는 서버의 파일을 삭제합니다. 종이로 뽑아 둔 자료는 없습니다.</li>
   <li>이미 모델 학습에 쓴 자료는 모델에서 뺄 수 없습니다.</li>
   <li>구글이 모은 광고 정보의 보관 기간은 구글 개인정보처리방침을 따릅니다.</li>
@@ -243,7 +243,7 @@ The app does not send recordings or text. The server may log general connection 
 <tr><td>Collected</td><td>Your own voice for the words you correct (up to 6 seconds) and the words around them (up to 0.5 seconds on each side), the text of that part before and after your correction, and a random number for each item. Up to 7 seconds at a time. It may contain nouns you said, such as names of people, places, and products, including the names of other people you mention.</td></tr>
 <tr><td>Not collected</td><td>Parts the app identified as spoken by other people (these may be mixed in if the app identifies a speaker incorrectly), parts containing numbers of four or more digits in a row or email addresses, the rest of your recordings, account and device information, recording titles and times</td></tr>
 <tr><td>Use</td><td>Training the speech recognition model. It is not sold, used for ads, or used to identify whose voice it is. The trained model is distributed in the app.</td></tr>
-<tr><td>Retention</td><td>One year from the day it is sent, then deleted automatically. If you turn the option off, it is deleted earlier.</td></tr>
+<tr><td>Retention</td><td>90 days from the day it is sent, then deleted automatically. If you turn the option off, it is deleted earlier.</td></tr>
 <tr><td>Legal basis</td><td>Your consent (Article 15(1)1 of the Korean Personal Information Protection Act). Only users who confirm they are 14 or older can take part. When using English or Japanese, you must be 18 or older and get permission from everyone you record.</td></tr>
 </table></div>
 <ul>
@@ -260,7 +260,7 @@ The app does not send recordings or text. The server may log general connection 
 <tr><td>Country</td><td>United States</td></tr>
 <tr><td>Data sent</td><td>The data listed as “Collected” above</td></tr>
 <tr><td>When and how</td><td>Sent over an encrypted connection each time you correct a word. A Cloudflare server in a country near where you connect receives it first, checks its format, and stores it in the United States. The country of that server depends on where you connect.</td></tr>
-<tr><td>Task and period</td><td>Receiving and storing the data, for one year from the day it is sent</td></tr>
+<tr><td>Task and period</td><td>Receiving and storing the data, for 90 days from the day it is sent</td></tr>
 <tr><td>How to refuse, and the effect</td><td>Do not agree on the consent screen, or turn the option off in Settings. No data is sent, and there is no other disadvantage.</td></tr>
 </table></div>
 
@@ -285,7 +285,7 @@ Transcription improvement data is only stored with Cloudflare and is not provide
   <li>When you tap Settings &gt; My Voice &gt; Delete Voice, your voice features are deleted from your iPhone.</li>
   <li>When you delete the app, all notes in its Documents folder and your voice features are deleted.</li>
   <li>Turning off the transcription improvement option in Settings stops sending and also deletes the data you sent from the server. If you are offline, it is deleted the next time you open the app. To delete the data but keep taking part, use the delete button in the same place.</li>
-  <li>After you delete the app, there is no way to tell which data you sent, so please turn the option off first. Data you do not delete is removed automatically after one year.</li>
+  <li>After you delete the app, there is no way to tell which data you sent, so please turn the option off first. Data you do not delete is removed automatically after 90 days.</li>
   <li>Deletion removes the files from the server. No paper copies are made.</li>
   <li>Data already used for training cannot be removed from the model.</li>
   <li>Retention of ad information collected by Google follows the Google Privacy Policy.</li>
@@ -377,7 +377,7 @@ For privacy questions or requests, please email us and we will reply.</p>
 <tr><td>集めるデータ</td><td>修正した言葉（最長6秒）と前後（それぞれ最長0.5秒）の自分の声、その部分の修正前と修正後のテキスト、データごとに付ける無作為な番号。1回につき最長7秒です。話した内容の名詞（人名・地名・商品名など）が含まれることがあり、自分が口にした他の人の名前も含まれることがあります。</td></tr>
 <tr><td>集めないデータ</td><td>アプリが他の人の発言と判断した部分（話者を間違えると混ざることがあります）、4桁以上続く番号やメールアドレスを含む部分、残りの録音、アカウントと端末の情報、録音のタイトルと時刻</td></tr>
 <tr><td>利用目的</td><td>文字起こしの誤りを減らす音声認識モデルを学習させ、アプリに組み込んで配布するため。誰の声かを特定する目的や広告には使わず、販売もしません。</td></tr>
-<tr><td>保存期間</td><td>送った日から1年。その後、自動的に削除します。協力をオフにすると、その前でも削除します。</td></tr>
+<tr><td>保存期間</td><td>送った日から90日。その後、自動的に削除します。協力をオフにすると、その前でも削除します。</td></tr>
 <tr><td>協力できる人</td><td>18歳以上で、録音する会話の参加者全員から録音と学習への利用の許可を得る人</td></tr>
 </table></div>
 <ul>
@@ -415,7 +415,7 @@ For privacy questions or requests, please email us and we will reply.</p>
   <li>アプリで記録を削除すると、録音とテキストがiPhoneから削除されます。</li>
   <li>アプリを削除すると、すべての記録と自分の声の特徴が削除されます。</li>
   <li>設定で協力をオフにすると、送信を止め、送ったデータもサーバーから削除します。オフラインのときは、次にアプリを開いたときに削除します。</li>
-  <li>アプリを削除すると、どのデータを送ったかがわからなくなります。先に協力をオフにしてください。削除しなかったデータは、1年後に自動的に削除されます。</li>
+  <li>アプリを削除すると、どのデータを送ったかがわからなくなります。先に協力をオフにしてください。削除しなかったデータは、90日後に自動的に削除されます。</li>
   <li>すでに学習に使ったデータは、モデルから取り除けません。</li>
 </ul>
 
